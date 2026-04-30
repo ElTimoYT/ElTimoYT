@@ -12,9 +12,9 @@ I'm a **Software Engineer** specializing in backend and frontend development. I 
 ## 🛠️ Technologies & Tools
 
 - **Backend**: Java, Spring Boot
-- **Frontend**: Angular, HTML, CSS, Bootstrap
+- **Frontend**: Angular, HTML, CSS
 - **Database**: MySQL
-- **Others**: REST APIs, Git, and more!
+- **Others**: REST APIs, Git, Python and more!
 
 ## 🌱 Currently Learning
 
