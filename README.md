@@ -15,8 +15,7 @@ Designing reliable, scalable software systems — from domain architecture and r
   <a href="https://github.com/ElTimoYT">
     <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <!-- Reemplaza este correo cuando crees tu email profesional (ej. nombre.apellido@gmail.com) -->
-  <a href="mailto:timopoepro06@gmail.com">
+  <a href="mailto:tl.poenaru@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
