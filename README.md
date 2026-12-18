@@ -38,14 +38,14 @@ I am a Software Engineering student at the **Polytechnic University of Madrid (2
 
 ## Featured Engineering Projects
 
-### 1. [TaskNest](https://github.com/ElTimoYT)
+### 1. [TaskNest](https://github.com/ElTimoYT/TaskNest)
 > Structured workflow and task management system engineered around modular backend architecture.
 
 - **Technical Scope:** Designed layered RESTful APIs and relational persistence models to handle structured workflows cleanly.
 - **Engineering Decisions:** Applied modular design principles to isolate business logic, security boundaries, and data access layers.
 - **Stack:** `Java` · `Spring Boot` · `REST APIs` · `SQL`
 
-### 2. [User Management System](https://github.com/ElTimoYT)
+### 2. [User Management System](https://github.com/ElTimoYT/user-app-frontend)
 > End-to-end identity and user management platform with decoupled backend services and a reactive client.
 
 - **Technical Scope:** Architected REST endpoints for user authentication, profile lifecycle management, and Role-Based Access Control (RBAC).
